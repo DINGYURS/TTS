@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#42b883" />
+      <stop offset="100%" stop-color="#009688" />
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-opacity="0.15" />
+    </filter>
+  </defs>
+  
+  <!-- Speech Bubble -->
+  <path d="M256 80C141.1 80 48 160.6 48 260.8c0 56.5 29.4 106.4 74.6 140 2.3 22.7-9.4 54.1-29.8 76.7 34.6 0 69.2-12.5 95.1-32.8 19.8 6.1 40.8 9.8 62.7 9.8 111.9 0 202.7-80.7 202.7-180.5S370.9 80 256 80z" fill="url(#bg)" filter="url(#shadow)" />
+  
+  <!-- Waveform (Center at 256, 260.8) -->
+  <rect x="142" y="235.8" width="28" height="50" rx="14" fill="#ffffff" />
+  <rect x="192" y="205.8" width="28" height="110" rx="14" fill="#ffffff" />
+  <rect x="242" y="170.8" width="28" height="180" rx="14" fill="#ffffff" />
+  <rect x="292" y="205.8" width="28" height="110" rx="14" fill="#ffffff" />
+  <rect x="342" y="235.8" width="28" height="50" rx="14" fill="#ffffff" />
+</svg>
