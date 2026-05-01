@@ -8,7 +8,7 @@ import requests
 
 API_KEY = os.getenv("MIMO_API_KEY", "").strip()
 BASE_URL = "https://api.xiaomimimo.com/v1"
-MODEL_NAME = "mimo-v2-tts"
+MODEL_NAME = "mimo-v2.5-tts"
 DEFAULT_AUDIO_FORMAT = "wav"
 REQUEST_TIMEOUT_SECONDS = 120
 SUPPORTED_AUDIO_FORMATS = {"wav", "mp3"}

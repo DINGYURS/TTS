@@ -35,7 +35,7 @@ const styleOptions = [
         type="password"
         size="large"
         show-password-on="click"
-        placeholder="输入小米 MIMO-v2-tts 密钥"
+        placeholder="输入小米 MIMO-v2.5-tts 密钥"
         class="w-full shadow-sm"
       />
       <p class="text-xs text-[#0891B2] mt-3 font-medium">密钥已安全加密存储于浏览器本地</p>
